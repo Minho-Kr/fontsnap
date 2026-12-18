@@ -1,0 +1,28 @@
+[package]
+name = "fontsnap"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "See any font at a glance: PNG/HTML specimen sheets, script coverage reports, side-by-side compare and folder catalogs"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/fontsnap"
+publish = false
+
+[lib]
+name = "fontsnap"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fontsnap"
+path = "src/main.rs"
+
+[dependencies]
+ab_glyph = "0.2.33"
+anyhow = "1.0"
+base64 = "0.22"
+clap = { version = "4.6", features = ["derive"] }
+png = "0.18"
+ttf-parser = "0.25"
+
+[dev-dependencies]
+ttf-parser = "0.25"
