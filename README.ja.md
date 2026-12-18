@@ -65,4 +65,4 @@ wrote fonts.html (95 faces from 93 files, 1168.0 KB)
 
 ## ライセンス
 
-Proprietary. All rights reserved. See LICENSE.
+[Apache License 2.0](LICENSE-APACHE) または [MIT License](LICENSE-MIT) のいずれかを選んで利用できます。

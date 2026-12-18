@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "See any font at a glance: PNG/HTML specimen sheets, script coverage reports, side-by-side compare and folder catalogs"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/fontsnap"
 publish = false
 

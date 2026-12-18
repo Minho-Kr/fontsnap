@@ -63,4 +63,4 @@ wrote fonts.html (95 faces from 93 files, 1168.0 KB)
 
 ## 许可
 
-Proprietary. All rights reserved. See LICENSE.
+可任选 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用。
